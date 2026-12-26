@@ -1,0 +1,24 @@
+{
+  "note": "SAMPLE DATA with made-up prices for development. Not live or verified.",
+  "kerala": {
+    "places": [
+      {"name": "Varkala Beach", "area": "Varkala", "type": "beaches", "cost_per_person": 0},
+      {"name": "Varkala surfing lesson", "area": "Varkala", "type": "adventure", "cost_per_person": 1500},
+      {"name": "Kappil backwaters boat ride", "area": "Varkala", "type": "nature", "cost_per_person": 300},
+      {"name": "Eravikulam National Park", "area": "Munnar", "type": "nature", "cost_per_person": 250},
+      {"name": "Munnar Tea Museum", "area": "Munnar", "type": "nature", "cost_per_person": 150},
+      {"name": "Kolukkumalai jeep trek", "area": "Munnar", "type": "adventure", "cost_per_person": 800}
+    ],
+    "stays": [
+      {"name": "Sample hostel", "area": "Varkala", "price_per_room_night": 900},
+      {"name": "Sample beach hotel", "area": "Varkala", "price_per_room_night": 2500},
+      {"name": "Sample homestay", "area": "Munnar", "price_per_room_night": 1400},
+      {"name": "Sample resort", "area": "Munnar", "price_per_room_night": 4000}
+    ],
+    "transport_from_chennai": [
+      {"mode": "train (sleeper)", "one_way_per_person": 450},
+      {"mode": "bus", "one_way_per_person": 1100},
+      {"mode": "flight", "one_way_per_person": 3800}
+    ]
+  }
+}
