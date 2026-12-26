@@ -6,6 +6,11 @@ Built with Microsoft Agent Framework, the Model Context Protocol (MCP), Gemini a
 
 > **Note:** transport, stay and activity prices are made-up sample data. Only Chennai to Kerala is covered. Nothing is booked.
 
+## Screenshots
+
+![TripPilot AI screen](Screenshot1.png)
+![TripPilot AI screen](Screenshot2.png)
+
 ## The problem
 
 Planning a trip means comparing transport, stays, attractions and weather separately, then checking that the total fits the budget. TripPilot does these steps from one request and replans when the first choice is too expensive.
